@@ -20,3 +20,7 @@ Start with a request like this one.
 > Redesign my email signature for client work. Use the attached logos in every example. Show me five styles, ask whether I want a personal autograph, and let me compare two prototypes. Include a shorter version for replies.
 
 The agent asks for missing details and your preferred mail app. You can keep your name typed, request original lettering, or supply your own artwork. After you approve the proof, the agent prepares the signature and setup instructions for your app.
+
+## License
+
+[MIT License](LICENSE) © 2026 Justin Chen. Include the license when redistributing the skill or demo.
